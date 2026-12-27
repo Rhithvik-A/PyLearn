@@ -14,7 +14,7 @@ app.add_middleware(
 )
 
 # Code Conversion Logic
-client = genai.Client(api_key="AIzaSyDShd2zDqHedJ6G8Z7dbeL6F4MxMiGI9Qk")
+client = genai.Client(api_key="")
 
 @app.get("/convert_code")
 def convert_code(Question: str = Query(..., description="Your question")):
